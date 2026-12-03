@@ -17,9 +17,18 @@ Problema 1 (ET.02.02): calcular el coste de una estancia en un aparcamiento a pa
 
 - [README](https://github.com/oscarpl06/ISO2-2026-GrupoC05-Testing-P1#readme): compilación, ejecución, clase y método que hay que probar, y decisiones de diseño.
 - [Enunciado (PDF)](https://github.com/oscarpl06/ISO2-2026-GrupoC05-Testing-P1/blob/main/docs/Enunciado_T2_ESP_2026-27v1.1.pdf)
+- [Diseño de los casos de prueba (paso 2, PDF)](https://github.com/oscarpl06/ISO2-2026-GrupoC05-Testing-P1/blob/develop/docs/ISO2-2026-GrupoC05-Testing-P1.pdf)
 - [Informes de pruebas](Informes-de-pruebas)
 - Versión publicada: `v1.0.0`
 
 ## Qué hay que probar
 
 `es.uclm.iso2.aparcamiento.dominio.CalculadoraTarifaAparcamiento#calcularCoste(LocalDateTime entrada, LocalDateTime salida)`
+
+## Diseño de los casos de prueba (paso 2)
+
+Documento: [ISO2-2026-GrupoC05-Testing-P1.pdf](https://github.com/oscarpl06/ISO2-2026-GrupoC05-Testing-P1/blob/develop/docs/ISO2-2026-GrupoC05-Testing-P1.pdf) (Pablo Menchén y Pablo Santillana).
+
+Contenido: pseudocódigo, unidades de prueba, variables, valores de prueba (clases de equivalencia, valores límite y conjetura de errores), número máximo de casos, Each Use, pairwise, cobertura de decisiones, MC/DC y comentario de resultados.
+
+Para el paso 3 recomendamos programar los casos **Each Use (EU-01 a EU-24)** y el **conjunto MC/DC reforzado (MC-01 a MC-12)**: entre los dos cubren todas las ramas y todas las fronteras (30/31, 430/431, 1439/1440/1441 y 1840/1841).

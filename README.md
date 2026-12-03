@@ -6,6 +6,7 @@ Problema 1 (ET.02.02) del segundo trabajo de Ingeniería del Software II (curso 
 **coste de la estancia en un aparcamiento**.
 
 - Enunciado: [`docs/Enunciado_T2_ESP_2026-27v1.1.pdf`](docs/Enunciado_T2_ESP_2026-27v1.1.pdf)
+- Diseño de los casos de prueba (paso 2): [`docs/ISO2-2026-GrupoC05-Testing-P1.pdf`](docs/ISO2-2026-GrupoC05-Testing-P1.pdf)
 - Wiki del proyecto (informes de pruebas): [Wiki](https://github.com/oscarpl06/ISO2-2026-GrupoC05-Testing-P1/wiki)
 
 ## Reparto de trabajo
