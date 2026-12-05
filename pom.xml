@@ -24,7 +24,7 @@
         <jar.plugin.version>3.4.2</jar.plugin.version>
         <site.plugin.version>3.21.0</site.plugin.version>
         <project.info.reports.version>3.8.0</project.info.reports.version>
-        <jacoco.version>0.8.12</jacoco.version>
+        <jacoco.version>0.8.14</jacoco.version>
 
         <main.class>es.uclm.iso2.aparcamiento.Main</main.class>
     </properties>
@@ -96,8 +96,8 @@
                             <goal>check</goal>
                         </goals>
                         <configuration>
-                            <!-- Se pondrá a true en el paso 3, cuando existan las pruebas. -->
-                            <haltOnFailure>false</haltOnFailure>
+                            <!-- Paso 3: las pruebas ya existen, así que el build falla si la cobertura de líneas baja del 80 %. -->
+                            <haltOnFailure>true</haltOnFailure>
                             <rules>
                                 <rule>
                                     <element>BUNDLE</element>

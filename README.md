@@ -135,4 +135,4 @@ Dudas del enunciado y decisión tomada:
 7. **Importes:** se usa `BigDecimal` con 2 decimales y redondeo `HALF_UP`, para evitar los errores de redondeo de `double`.
 8. **Zona horaria / cambios de hora:** se usa `LocalDateTime` (hora local del ticket) y no se tienen en cuenta los cambios de horario de verano.
 9. **Formato en consola:** `dd/MM/aaaa HH:mm`, con validación estricta (p. ej., `31/02/2026` se rechaza). Si la salida se deja vacía, se toma la hora actual del `Clock` inyectado. `salir` termina la aplicación.
-10. **Pruebas:** este paso no incluye pruebas (las diseñan y programan otras parejas). Por eso la regla de JaCoCo del 80 % de líneas está con `haltOnFailure=false`. Diego y Ángel la pondrán a `true` en el paso 3.
+10. **Pruebas:** el paso 1 no incluía pruebas (las diseñan y programan otras parejas). En el paso 3 (rama `hotfix/paso3-pruebas`) se han añadido las pruebas JUnit y la regla de JaCoCo del 80 % de líneas está con `haltOnFailure=true`. Resultados en la página [Informes de pruebas](docs/wiki/Informes-de-pruebas.md).
