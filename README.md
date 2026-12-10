@@ -21,7 +21,7 @@ Problema 1 (ET.02.02) del segundo trabajo de Ingeniería del Software II (curso 
 - `main`: versiones publicadas (etiqueta `v1.0.0`).
 - `develop`: integración del código.
 - `feature/…`: cada cambio se hace en una rama `feature/…` y entra en `develop` mediante pull request.
-- `hotfix/…`: la usará la pareja del paso 3 para añadir las pruebas.
+- `hotfix/…`: la usa la pareja del paso 3 para añadir las pruebas. `hotfix/paso3-pruebas` sale de `main`, sube la versión a `1.0.1` y se integra en `main` y en `develop` mediante pull request (git flow).
 
 ## Cómo se compila y se ejecuta
 
@@ -135,4 +135,4 @@ Dudas del enunciado y decisión tomada:
 7. **Importes:** se usa `BigDecimal` con 2 decimales y redondeo `HALF_UP`, para evitar los errores de redondeo de `double`.
 8. **Zona horaria / cambios de hora:** se usa `LocalDateTime` (hora local del ticket) y no se tienen en cuenta los cambios de horario de verano.
 9. **Formato en consola:** `dd/MM/aaaa HH:mm`, con validación estricta (p. ej., `31/02/2026` se rechaza). Si la salida se deja vacía, se toma la hora actual del `Clock` inyectado. `salir` termina la aplicación.
-10. **Pruebas:** este paso no incluye pruebas (las diseñan y programan otras parejas). Por eso la regla de JaCoCo del 80 % de líneas está con `haltOnFailure=false`. Diego y Ángel la pondrán a `true` en el paso 3.
+10. **Pruebas:** el paso 1 no incluía pruebas (las diseñan y programan otras parejas). En el paso 3 (rama `hotfix/paso3-pruebas`) se han añadido las pruebas JUnit y la regla de JaCoCo del 80 % de líneas está con `haltOnFailure=true`. Resultados en la página [Informes de pruebas](docs/wiki/Informes-de-pruebas.md).
