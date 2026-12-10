@@ -2,7 +2,8 @@
 
 **Paso 3 (implementación de las pruebas):** Diego y Ángel (pareja 3).
 **Diseño de los casos (paso 2):** Pablo Menchén y Pablo Santillana — [`ISO2-2026-GrupoC05-Testing-P1.pdf`](https://github.com/oscarpl06/ISO2-2026-GrupoC05-Testing-P1/blob/develop/docs/ISO2-2026-GrupoC05-Testing-P1.pdf).
-**Rama:** `hotfix/paso3-pruebas`, creada desde `main` (v1.0.0).
+**Rama:** `hotfix/paso3-pruebas`, creada desde `main` (v1.0.0). Sube la versión del `pom.xml` a `1.0.1` y se integra en `main` y en `develop` mediante pull request (git flow).
+**Integración continua:** la ejecución de GitHub Actions (`mvn -B verify`, JDK 21) sobre la rama `hotfix/paso3-pruebas` termina en ✅ *success*.
 
 ## Resumen
 
@@ -51,7 +52,7 @@ Los casos con valores inválidos (entrada `null`, salida `null` y salida anterio
 
 ## Decisiones tomadas en el paso 3
 
-1. **Rama `hotfix/paso3-pruebas` desde `main`**, como pide el enunciado y siguiendo la convención `hotfix/…` del README.
+1. **Rama `hotfix/paso3-pruebas` desde `main`**, como pide el enunciado y siguiendo la convención `hotfix/…` del README. Como en git flow, el hotfix sube la versión (de `0.1.0-SNAPSHOT` a `1.0.1`, porque la versión publicada en `main` es la 1.0.0) y se integra en `main` y en `develop`.
 2. **Pruebas parametrizadas** (`@ParameterizedTest` + `@CsvSource`): cada fila de la tabla del paso 2 es una línea del CSV, así se puede comparar directamente con el PDF.
 3. **Se han programado todos los conjuntos**, no solo los recomendados (EU y MC). El coste es bajo con pruebas parametrizadas, y así queda comprobado también el pairwise.
 4. **Consola con dobles de prueba:** `AplicacionAparcamiento` se prueba con implementaciones falsas de `EntradaDatos` y `SalidaDatos` y un `Clock.fixed(...)`, sin teclado ni reloj real.

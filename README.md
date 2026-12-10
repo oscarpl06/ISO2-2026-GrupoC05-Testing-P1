@@ -21,7 +21,7 @@ Problema 1 (ET.02.02) del segundo trabajo de Ingeniería del Software II (curso 
 - `main`: versiones publicadas (etiqueta `v1.0.0`).
 - `develop`: integración del código.
 - `feature/…`: cada cambio se hace en una rama `feature/…` y entra en `develop` mediante pull request.
-- `hotfix/…`: la usará la pareja del paso 3 para añadir las pruebas.
+- `hotfix/…`: la usa la pareja del paso 3 para añadir las pruebas. `hotfix/paso3-pruebas` sale de `main`, sube la versión a `1.0.1` y se integra en `main` y en `develop` mediante pull request (git flow).
 
 ## Cómo se compila y se ejecuta
 
