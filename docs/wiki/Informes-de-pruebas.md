@@ -25,7 +25,7 @@ mvn clean verify        # ejecuta las pruebas y falla si la cobertura de líneas
 mvn clean verify site   # además genera los informes HTML
 ```
 
-- Surefire: `target/surefire-reports/` (y `target/site/surefire-report.html` con `site`).
+- Surefire: `target/surefire-reports/` (y `target/site/surefire.html` con `site`).
 - JaCoCo: `target/site/jacoco/index.html`.
 - La integración continua (GitHub Actions, JDK 21) ejecuta `mvn -B verify` y publica los dos informes como artefacto `informes`.
 

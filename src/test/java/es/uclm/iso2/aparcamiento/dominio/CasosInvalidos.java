@@ -25,6 +25,7 @@ final class CasosInvalidos {
         FechaNulaException e = assertThrows(FechaNulaException.class,
                 () -> calculadora.calcularCoste(null, ENTRADA));
         assertEquals("entrada", e.getCampo());
+        assertEquals("La fecha/hora de entrada no puede ser nula", e.getMessage());
     }
 
     /** salida null → FechaNulaException con campo "salida". */
@@ -32,6 +33,7 @@ final class CasosInvalidos {
         FechaNulaException e = assertThrows(FechaNulaException.class,
                 () -> calculadora.calcularCoste(ENTRADA, null));
         assertEquals("salida", e.getCampo());
+        assertEquals("La fecha/hora de salida no puede ser nula", e.getMessage());
     }
 
     /** salida anterior a la entrada → SalidaAnteriorAEntradaException. */
@@ -40,5 +42,6 @@ final class CasosInvalidos {
                 () -> calculadora.calcularCoste(ENTRADA, salida));
         assertEquals(ENTRADA, e.getEntrada());
         assertEquals(salida, e.getSalida());
+        assertEquals("La salida (" + salida + ") es anterior a la entrada (" + ENTRADA + ")", e.getMessage());
     }
 }
