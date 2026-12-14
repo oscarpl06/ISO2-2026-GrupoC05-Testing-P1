@@ -13,7 +13,7 @@ Problema 1 (ET.02.02) del segundo trabajo de Ingeniería del Software II (curso 
 | Paso | Qué | Quién |
 |------|-----|-------|
 | 1 | Implementación del programa (este código) | **Óscar** |
-| 2 | Diseño de los casos de prueba (ejercicio teórico) | Los Pablos |
+| 2 | Diseño de los casos de prueba (ejercicio teórico) | Pablo Menchén y Pablo Santillana |
 | 3 | Implementación de las pruebas en JUnit, Surefire y JaCoCo (rama `hotfix`) | Diego y Ángel |
 
 ## Ramas

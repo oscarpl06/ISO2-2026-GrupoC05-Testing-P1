@@ -10,7 +10,7 @@ Problema 1 (ET.02.02): calcular el coste de una estancia en un aparcamiento a pa
 | Paso | Qué | Quién |
 |------|-----|-------|
 | 1 | Implementación del programa | Óscar |
-| 2 | Diseño de los casos de prueba (ejercicio teórico) | Los Pablos |
+| 2 | Diseño de los casos de prueba (ejercicio teórico) | Pablo Menchén y Pablo Santillana |
 | 3 | Pruebas JUnit + Surefire + JaCoCo (rama `hotfix`) | Diego y Ángel |
 
 ## Enlaces
