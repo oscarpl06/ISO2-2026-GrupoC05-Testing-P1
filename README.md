@@ -19,7 +19,7 @@ Problema 1 (ET.02.02) del segundo trabajo de Ingeniería del Software II (curso 
 
 ## Ramas
 
-- `main`: versiones publicadas. Tiene la versión del paso 1 y pasa a `1.0.1` con el hotfix del paso 3 (la etiqueta `v1.0.1` se creará al fusionar el PR #6).
+- `main`: versiones publicadas. Tiene la versión del paso 1 y pasa a `1.0.1` con el hotfix del paso 3 (etiqueta `v1.0.1`, creada al fusionar el PR #6).
 - `develop`: integración del código.
 - `feature/…`: cada cambio se hace en una rama `feature/…` y entra en `develop` mediante pull request.
 - `hotfix/…`: la usa la pareja del paso 3 para añadir las pruebas. `hotfix/paso3-pruebas` sale de `main`, sube la versión a `1.0.1` y se integra en `main` y en `develop` mediante pull request (git flow).
