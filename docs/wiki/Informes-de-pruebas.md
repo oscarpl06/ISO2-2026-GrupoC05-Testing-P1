@@ -1,7 +1,7 @@
 # Informes de pruebas — Problema 1 (Aparcamiento)
 
 - **Paso 3 (implementación de las pruebas):** Pareja 3 — Diego y Ángel.
-- **Diseño de los casos (paso 2):** Pareja 2 — Pablo Menchén y Pablo Santillana: [`ISO2-2026-GrupoC05-Testing-P1.pdf`](https://github.com/oscarpl06/ISO2-2026-GrupoC05-Testing-P1/blob/develop/docs/ISO2-2026-GrupoC05-Testing-P1.pdf).
+- **Diseño de los casos (paso 2):** Pareja 2 — Pablo Menchén y Pablo Santillana: [`ISO2-2026-GrupoC05-Testing-P1.pdf`](https://github.com/oscarpl06/ISO2-2026-GrupoC05-Testing-P1/wiki/ISO2-2026-GrupoC05-Testing-P1.pdf).
 - **Rama de pruebas:** `hotfix/paso3-pruebas`, creada desde `main`. Sube la versión del `pom.xml` a `1.0.1` y se integra en `main` (PR [#6](https://github.com/oscarpl06/ISO2-2026-GrupoC05-Testing-P1/pull/6)) y en `develop` (PR [#7](https://github.com/oscarpl06/ISO2-2026-GrupoC05-Testing-P1/pull/7)), como en git flow.
 - **Ejecución de este informe:** `mvn clean verify site` el 13/12/2026 a las 20:00, sobre el commit [`8256c8c`](https://github.com/oscarpl06/ISO2-2026-GrupoC05-Testing-P1/commit/8256c8c628588b2e3d850a1845fd748134a1fa83) de la rama `hotfix/paso3-pruebas` (JDK 25, Maven 3.9.16).
 - **Integración continua:** GitHub Actions (`mvn -B verify`, JDK 21) termina en ✅ *success* en la rama y en los dos PR.
