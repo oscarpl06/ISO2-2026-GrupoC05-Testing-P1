@@ -7,13 +7,14 @@ Problema 1 (ET.02.02) del segundo trabajo de Ingeniería del Software II (curso 
 
 - Enunciado: [`docs/Enunciado_T2_ESP_2026-27v1.1.pdf`](docs/Enunciado_T2_ESP_2026-27v1.1.pdf)
 - Wiki del proyecto (informes de pruebas): [Wiki](https://github.com/oscarpl06/ISO2-2026-GrupoC05-Testing-P1/wiki)
+- Diseño de los casos de prueba (paso 2): [`ISO2-2026-GrupoC05-Testing-P1.pdf`](https://github.com/oscarpl06/ISO2-2026-GrupoC05-Testing-P1/wiki/ISO2-2026-GrupoC05-Testing-P1.pdf) (en la wiki)
 
 ## Reparto de trabajo
 
 | Paso | Qué | Quién |
 |------|-----|-------|
 | 1 | Implementación del programa (este código) | **Óscar** |
-| 2 | Diseño de los casos de prueba (ejercicio teórico) | Los Pablos |
+| 2 | Diseño de los casos de prueba (ejercicio teórico) | Pablo M. y Pablo S. |
 | 3 | Implementación de las pruebas en JUnit, Surefire y JaCoCo (rama `hotfix`) | Diego y Ángel |
 
 ## Ramas

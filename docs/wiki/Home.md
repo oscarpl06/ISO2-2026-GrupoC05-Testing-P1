@@ -10,13 +10,14 @@ Problema 1 (ET.02.02): calcular el coste de una estancia en un aparcamiento a pa
 | Paso | Qué | Quién |
 |------|-----|-------|
 | 1 | Implementación del programa | Óscar |
-| 2 | Diseño de los casos de prueba (ejercicio teórico) | Los Pablos |
+| 2 | Diseño de los casos de prueba (ejercicio teórico) | Pablo M. y Pablo S. |
 | 3 | Pruebas JUnit + Surefire + JaCoCo (rama `hotfix`) | Diego y Ángel |
 
 ## Enlaces
 
 - [README](https://github.com/oscarpl06/ISO2-2026-GrupoC05-Testing-P1#readme): compilación, ejecución, clase y método que hay que probar, y decisiones de diseño.
 - [Enunciado (PDF)](https://github.com/oscarpl06/ISO2-2026-GrupoC05-Testing-P1/blob/main/docs/Enunciado_T2_ESP_2026-27v1.1.pdf)
+- [Diseño de los casos de prueba (paso 2, PDF)](https://github.com/oscarpl06/ISO2-2026-GrupoC05-Testing-P1/wiki/ISO2-2026-GrupoC05-Testing-P1.pdf)
 - [Informes de pruebas](Informes-de-pruebas)
 - Versión publicada: `v1.0.0`
 
